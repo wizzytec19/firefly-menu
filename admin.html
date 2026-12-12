@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Firefly Café | Management</title><link rel="stylesheet" href="admin.css">
+</head><body>
+<section id="gate"><form id="login" class="panel"><h1>Firefly Management</h1><label>Email<input id="em" type="email" required autocomplete="username"></label><label>Password<input id="pw" type="password" required autocomplete="current-password"></label><button class="btn">Sign in</button></form></section>
+<div id="app" hidden>
+<header><b>Firefly Café</b><nav><button data-view="overview">Overview</button><button data-view="items">Items</button><button data-view="cats">Categories</button></nav><button class="btn ghost" id="out">Sign out</button></header>
+<main id="main"></main></div>
+<dialog id="dlg"><form method="dialog"></form></dialog><div id="toast" role="status"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="supabase.js"></script><script src="admin.js"></script>
+</body></html>
